@@ -18,3 +18,5 @@ airflow.db
 **/.astro/*manifest*.slim.json
 # Datos generados por los DAGs (capa bronce local)
 include/bronce/
+# Datos generados por los DAGs (capa plata local)
+include/plata/
