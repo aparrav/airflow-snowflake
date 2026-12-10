@@ -12,7 +12,7 @@ from datetime import datetime as dt, timezone # para marcar la hora de extracci�
 from pathlib import Path                      # para manejar rutas de archivos
 
 import requests                               # para llamar a la API
-from airflow.sdk import dag, task             # decoradores de Airflow 3 (TaskFlow API)
+from airflow.sdk import Asset,dag, task             # decoradores de Airflow 3 (TaskFlow API)
 from pendulum import datetime                 # fechas con zona horaria
 
 # Constantes del pipeline: para cambiar monedas, solo editas esta lista
@@ -45,7 +45,7 @@ def indicadores_bronce():
         print(f"Fecha {datos['date']}: {len(datos['rates'])} monedas recibidas")
         return datos  # diccionario pequeño: está bien pasarlo por XCom
 
-    @task
+    @task(outlets=[Asset("tipos_cambio_bronce")])  # al terminar, avisa que bronce tiene datos nuevos
     def guardar_bronce(datos: dict) -> str:
         """Guarda la respuesta como JSON, agregando cuándo se extrajo."""
         CARPETA_BRONCE.mkdir(parents=True, exist_ok=True)  # crea la carpeta si no existe
