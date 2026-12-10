@@ -94,7 +94,7 @@ def tipos_cambio_plata():
         # Con volúmenes grandes, esta tarea escribiría un archivo y retornaría solo su ruta.
         return filas
 
-    @task
+    @task(outlets=[Asset("tipos_cambio_plata")])  # al terminar, avisa que plata tiene datos nuevos
     def deduplicar_y_guardar(filas: list[dict]) -> str:
         """
         Deja una sola fila por (fecha, moneda_base, moneda) y escribe la tabla.
