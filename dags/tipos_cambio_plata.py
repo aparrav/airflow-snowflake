@@ -1,26 +1,28 @@
 """
 ## Tipos de cambio → capa plata
 
-Lee todos los archivos JSON de la capa bronce y construye una tabla limpia
-en include/plata/tipos_cambio.csv, con una fila por fecha y moneda.
+Construye la capa plata en dos versiones que conviven mientras migramos a Snowflake:
 
-**Cuándo corre:** no tiene horario fijo. Se ejecuta automáticamente cada vez
-que el DAG de bronce publica datos nuevos (Asset "tipos_cambio_bronce").
+1. **Local (Python):** lee los JSON de include/bronce/ y escribe
+   include/plata/tipos_cambio.csv. Es la que todavía usa la capa oro.
+2. **Snowflake (SQL):** ejecuta include/sql/silver_tipos_cambio.sql, que construye
+   TIPOS_CAMBIO.SILVER.TIPOS_CAMBIO a partir de la tabla de bronce.
 
-**Qué garantiza la capa plata:**
-- Formato tabular: una fila por (fecha, moneda_base, moneda).
-- Tipos correctos: la tasa es un número; la fecha, texto ISO (AAAA-MM-DD).
-- Validación: se descartan tasas vacías, no numéricas o menores o iguales a cero.
-- Sin duplicados: si bronce se ejecutó varias veces el mismo día, se conserva
-  la extracción más reciente.
-- Reproducible: cada ejecución reconstruye la tabla completa desde bronce,
-  así que correrla dos veces da el mismo resultado (idempotencia).
+**Cuándo corre:** sin horario fijo. Se ejecuta automáticamente cada vez que
+el DAG de bronce publica datos nuevos (Asset "tipos_cambio_bronce").
+
+**Qué garantiza la capa plata (en ambas versiones):**
+- Una fila por (fecha, moneda_base, moneda).
+- Solo tasas numéricas y mayores que cero.
+- Sin duplicados: se conserva la extracción más reciente de cada dato.
+- Reproducible: cada ejecución reconstruye la tabla completa (idempotencia).
 """
 
-import csv                                    # para escribir la tabla en formato CSV
+import csv                                    # para escribir la tabla local en formato CSV
 import json                                   # para leer los archivos de bronce
 from pathlib import Path                      # para manejar rutas de archivos
 
+from airflow.providers.snowflake.hooks.snowflake import SnowflakeHook  # cliente de Snowflake para Airflow
 from airflow.sdk import Asset, dag, task      # Asset: dato que dispara este DAG
 from pendulum import datetime                 # fechas con zona horaria
 
@@ -29,10 +31,15 @@ CARPETA_BRONCE = Path("/usr/local/airflow/include/bronce")
 CARPETA_PLATA = Path("/usr/local/airflow/include/plata")
 ARCHIVO_PLATA = CARPETA_PLATA / "tipos_cambio.csv"
 
+# SQL de la capa plata en Snowflake, en su propio archivo (fácil de probar y revisar)
+ARCHIVO_SQL_PLATA = Path("/usr/local/airflow/include/sql/silver_tipos_cambio.sql")
+SNOWFLAKE_CONN_ID = "snowflake_default"          # conexión definida en el .env
+TABLA_PLATA = "TIPOS_CAMBIO.SILVER.TIPOS_CAMBIO"
+
 # El mismo nombre que usa el DAG de bronce en su "outlet": así se conectan ambos DAGs
 BRONCE_TIPOS_CAMBIO = Asset("tipos_cambio_bronce")
 
-# Orden de las columnas de la tabla de plata
+# Orden de las columnas de la tabla de plata local
 COLUMNAS = ["fecha", "moneda_base", "moneda", "tasa", "extraido_en", "archivo_origen"]
 
 
@@ -46,35 +53,28 @@ COLUMNAS = ["fecha", "moneda_base", "moneda", "tasa", "extraido_en", "archivo_or
 )
 def tipos_cambio_plata():
 
+    # ------------------------------------------------------------------
+    # Versión local (Python + CSV): se mantiene hasta migrar oro (parte 4c)
+    # ------------------------------------------------------------------
+
     @task
     def normalizar_bronce() -> list[dict]:
         """
         Lee cada JSON de bronce y "aplana" el diccionario de tasas:
         una respuesta con 5 monedas se convierte en 5 filas.
-
-        Ejemplo de entrada (un archivo de bronce):
-            {"base": "USD", "date": "2026-12-09",
-             "rates": {"EUR": 0.919, "GBP": 0.766}, "_extraido_en": "..."}
-
-        Salida (2 filas):
-            {"fecha": "2026-12-09", "moneda_base": "USD", "moneda": "EUR", "tasa": 0.919, ...}
-            {"fecha": "2026-12-09", "moneda_base": "USD", "moneda": "GBP", "tasa": 0.766, ...}
         """
         filas = []
         descartadas = 0
 
-        # glob busca archivos por patrón: solo los de tipos de cambio, no los antiguos de mindicador
+        # glob busca archivos por patrón: solo los de tipos de cambio
         archivos = sorted(CARPETA_BRONCE.glob("tipos_cambio_*.json"))
         print(f"Archivos de bronce encontrados: {len(archivos)}")
 
         for archivo in archivos:
             datos = json.loads(archivo.read_text(encoding="utf-8"))
 
-            # Recorre cada par moneda → tasa del diccionario "rates"
             for moneda, tasa in datos["rates"].items():
-
-                # Validación: la tasa debe ser un número positivo.
-                # isinstance descarta textos o nulos; bool se excluye porque en Python True cuenta como número.
+                # Validación: la tasa debe ser un número positivo (bool se excluye: en Python True cuenta como número)
                 if not isinstance(tasa, (int, float)) or isinstance(tasa, bool) or tasa <= 0:
                     descartadas += 1
                     print(f"Descartada: {archivo.name} {moneda}={tasa!r}")
@@ -86,46 +86,60 @@ def tipos_cambio_plata():
                     "moneda": moneda,
                     "tasa": float(tasa),                      # tipo explícito: siempre decimal
                     "extraido_en": datos["_extraido_en"],     # cuándo lo bajamos (para deduplicar)
-                    "archivo_origen": archivo.name,           # trazabilidad: de qué archivo salió
+                    "archivo_origen": archivo.name,           # trazabilidad
                 })
 
         print(f"Filas válidas: {len(filas)} · descartadas: {descartadas}")
-        # Nota: pasamos las filas por XCom porque son pocas (unas 5 por día).
-        # Con volúmenes grandes, esta tarea escribiría un archivo y retornaría solo su ruta.
-        return filas
+        return filas  # pocas filas: está bien pasarlas por XCom
 
-    @task(outlets=[Asset("tipos_cambio_plata")])  # al terminar, avisa que plata tiene datos nuevos
+    @task(outlets=[Asset("tipos_cambio_plata")])  # avisa a oro (que todavía lee el CSV local)
     def deduplicar_y_guardar(filas: list[dict]) -> str:
-        """
-        Deja una sola fila por (fecha, moneda_base, moneda) y escribe la tabla.
-
-        Si bronce corrió dos veces el mismo día, habrá dos filas para la misma
-        fecha y moneda. Se conserva la de extraido_en más reciente, porque es
-        la versión más actualizada del dato.
-        """
+        """Deja una sola fila por (fecha, moneda_base, moneda) y escribe el CSV local."""
         mejores = {}
         for fila in filas:
             clave = (fila["fecha"], fila["moneda_base"], fila["moneda"])
-            # Las fechas ISO se pueden comparar como texto: "2026-12-10" > "2026-12-09"
+            # Las fechas ISO se pueden comparar como texto: se queda la extracción más reciente
             if clave not in mejores or fila["extraido_en"] > mejores[clave]["extraido_en"]:
                 mejores[clave] = fila
 
-        # Orden estable: por fecha y luego por moneda, para que el archivo sea fácil de leer y comparar
         resultado = sorted(mejores.values(), key=lambda f: (f["fecha"], f["moneda"]))
 
         CARPETA_PLATA.mkdir(parents=True, exist_ok=True)
-        # "w" sobrescribe: la tabla se reconstruye completa en cada ejecución (idempotencia)
-        with ARCHIVO_PLATA.open("w", newline="", encoding="utf-8") as f:
+        with ARCHIVO_PLATA.open("w", newline="", encoding="utf-8") as f:   # "w" sobrescribe: idempotencia
             escritor = csv.DictWriter(f, fieldnames=COLUMNAS)
             escritor.writeheader()
             escritor.writerows(resultado)
 
         print(f"Duplicados eliminados: {len(filas) - len(resultado)}")
-        print(f"Tabla de plata: {len(resultado)} filas en {ARCHIVO_PLATA}")
+        print(f"Tabla de plata local: {len(resultado)} filas en {ARCHIVO_PLATA}")
         return str(ARCHIVO_PLATA)
 
-    # Dependencia: deduplicar_y_guardar recibe las filas de normalizar_bronce
+    # ------------------------------------------------------------------
+    # Versión Snowflake (SQL)
+    # ------------------------------------------------------------------
+
+    @task
+    def construir_plata_snowflake() -> int:
+        """
+        Ejecuta el SQL de plata en Snowflake y devuelve cuántas filas quedaron.
+
+        Toda la lógica (aplanar, validar, deduplicar) vive en el archivo .sql:
+        Python solo lo lee y se lo entrega a Snowflake. Así, el que transforma
+        los datos es Snowflake, y Airflow solo orquesta.
+        """
+        hook = SnowflakeHook(snowflake_conn_id=SNOWFLAKE_CONN_ID)   # usa la conexión del .env
+        sql = ARCHIVO_SQL_PLATA.read_text(encoding="utf-8")          # lee el archivo SQL
+        hook.run(sql)                                                # lo ejecuta en Snowflake
+
+        total = hook.get_first(f"SELECT COUNT(*) FROM {TABLA_PLATA}")[0]
+        print(f"Tabla de plata en Snowflake: {total} filas en {TABLA_PLATA}")
+        return total
+
+    # Dependencias:
+    # - local: normalizar → deduplicar y guardar
+    # - Snowflake: independiente de la local, corre en paralelo
     deduplicar_y_guardar(normalizar_bronce())
+    construir_plata_snowflake()
 
 
 tipos_cambio_plata()
