@@ -22,3 +22,4 @@ include/bronce/
 include/plata/
 #Datos generados por los DAGs (capa oro local)
 include/oro/
+include/llaves/
