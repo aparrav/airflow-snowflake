@@ -23,3 +23,8 @@ include/plata/
 #Datos generados por los DAGs (capa oro local)
 include/oro/
 include/llaves/
+# Configuración personal del editor (cada desarrollador tiene la suya)
+.vscode/
+
+# Archivos temporales de Office (aparecen mientras un documento está abierto)
+~$*
