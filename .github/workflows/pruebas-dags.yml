@@ -1,0 +1,22 @@
+# Workflow de integración continua (CI): ejecuta las pruebas de los DAGs.
+# GitHub lo lee automáticamente desde .github/workflows/ y lo corre en sus servidores.
+name: Pruebas de DAGs
+
+on: # cuándo se ejecuta
+  pull_request: # en cada PR que apunte a develop o main
+    branches: [develop, main]
+  push: # y en cada push directo a develop o main (por ejemplo, tras un merge)
+    branches: [develop, main]
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest # máquina Linux nueva y limpia, que GitHub presta en cada ejecución
+    steps:
+      - name: Descargar el código del repo
+        uses: actions/checkout@v4 # trae SOLO lo commiteado: aquí se habrían notado los SQL faltantes
+
+      - name: Instalar Astro CLI
+        run: curl -sSL install.astronomer.io | sudo bash -s # instalador oficial de Astro para Linux
+
+      - name: Ejecutar las pruebas
+        run: astro dev pytest # el mismo comando que usas en tu PC
