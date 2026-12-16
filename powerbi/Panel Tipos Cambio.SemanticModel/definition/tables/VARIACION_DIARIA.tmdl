@@ -1,0 +1,97 @@
+table VARIACION_DIARIA
+	lineageTag: 284a9461-067a-4912-982c-7f00a8749ba8
+
+	measure 'Tasa Ultima' =
+			
+			VAR ultimaFecha = MAX ( VARIACION_DIARIA[FECHA] )        -- busca la última fecha visible
+			RETURN
+			    CALCULATE ( AVERAGE ( VARIACION_DIARIA[TASA] ),
+			                VARIACION_DIARIA[FECHA] = ultimaFecha )   -- devuelve la tasa solo de ese día
+		lineageTag: e806ce21-ddc8-481b-9cef-1b8b2f53ce7b
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Variacion Ultimo Dia %' =
+			
+			VAR ultimaFecha = MAX ( VARIACION_DIARIA[FECHA] )        -- última fecha visible
+			RETURN
+			    CALCULATE ( AVERAGE ( VARIACION_DIARIA[VARIACION_PCT] ),
+			                VARIACION_DIARIA[FECHA] = ultimaFecha ) / 100   -- /100: el SQL la guardó como 0.44, no 0.0044
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 2a8e2220-f25a-4786-b821-2c283a968c30
+
+	column FECHA
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: df2dabf0-dcc9-4f62-8ab9-4888f4faa1c0
+		summarizeBy: none
+		sourceColumn: FECHA
+
+		variation Variation
+			isDefault
+			relationship: 8853a6ce-0410-400a-b947-2d938a6a030e
+			defaultHierarchy: LocalDateTable_49b32249-b690-488d-bfe1-615e473b07b6.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column MONEDA_BASE
+		dataType: string
+		lineageTag: e5cef674-efbe-4054-99f9-0a2623052957
+		summarizeBy: none
+		sourceColumn: MONEDA_BASE
+
+		annotation SummarizationSetBy = Automatic
+
+	column MONEDA
+		dataType: string
+		lineageTag: 6ee70b4a-8fc3-4348-a9c9-3480d5ffe9e3
+		summarizeBy: none
+		sourceColumn: MONEDA
+
+		annotation SummarizationSetBy = Automatic
+
+	column TASA
+		dataType: double
+		lineageTag: f939e7a9-bb99-4fa1-bcc0-f3b4d54b3ca7
+		summarizeBy: sum
+		sourceColumn: TASA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TASA_ANTERIOR
+		dataType: double
+		lineageTag: f3262ed8-43a5-4ccf-a8f5-b5014a5fb15f
+		summarizeBy: sum
+		sourceColumn: TASA_ANTERIOR
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column VARIACION_PCT
+		dataType: double
+		lineageTag: 503da6de-f4b6-4156-a40f-660e27d72939
+		summarizeBy: sum
+		sourceColumn: VARIACION_PCT
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition VARIACION_DIARIA = m
+		mode: import
+		source =
+				let
+				    Origen = Snowflake.Databases("aegqcqi-kb35541.snowflakecomputing.com","WH_AIRFLOW",[Implementation="2.0", Role="ROL_POWERBI"]),
+				    TIPOS_CAMBIO_Database = Origen{[Name="TIPOS_CAMBIO",Kind="Database"]}[Data],
+				    GOLD_Schema = TIPOS_CAMBIO_Database{[Name="GOLD",Kind="Schema"]}[Data],
+				    VARIACION_DIARIA_Table = GOLD_Schema{[Name="VARIACION_DIARIA",Kind="Table"]}[Data]
+				in
+				    VARIACION_DIARIA_Table
+
+	annotation PBI_ResultType = Table
+

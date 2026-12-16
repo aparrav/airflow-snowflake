@@ -1,0 +1,2636 @@
+cultureInfo es-MX
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "variacion_diaria": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VARIACION_DIARIA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "variacion diaria": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "VARIACION_DIARIA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "variacion_diaria.fecha": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VARIACION_DIARIA",
+			          "ConceptualProperty": "FECHA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "variacion_diaria.fecha.jerarquía_de_fecha": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VARIACION_DIARIA",
+			          "VariationSource": "FECHA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jerarquía de fecha": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "variacion_diaria.fecha.año": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VARIACION_DIARIA",
+			          "VariationSource": "FECHA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Año"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "año": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha año": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "variacion_diaria.fecha.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VARIACION_DIARIA",
+			          "VariationSource": "FECHA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha trimestre": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "variacion_diaria.fecha.me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VARIACION_DIARIA",
+			          "VariationSource": "FECHA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Mes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "me": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha me": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "variacion_diaria.fecha.día": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VARIACION_DIARIA",
+			          "VariationSource": "FECHA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Día"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "día": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha día": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "variacion_diaria.moneda_base": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VARIACION_DIARIA",
+			          "ConceptualProperty": "MONEDA_BASE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "moneda base": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "MONEDA_BASE": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "moneda headquarters": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "moneda center": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "moneda seat": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "moneda station": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "moneda pier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.451
+			          }
+			        }
+			      ]
+			    },
+			    "variacion_diaria.moneda": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VARIACION_DIARIA",
+			          "ConceptualProperty": "MONEDA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "moneda": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "variacion_diaria.tasa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VARIACION_DIARIA",
+			          "ConceptualProperty": "TASA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tasa": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "variacion_diaria.tasa_anterior": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VARIACION_DIARIA",
+			          "ConceptualProperty": "TASA_ANTERIOR"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tasa anterior": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TASA_ANTERIOR": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "variacion_diaria.variacion_pct": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VARIACION_DIARIA",
+			          "ConceptualProperty": "VARIACION_PCT"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "variacion pct": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "VARIACION_PCT": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "variacion_diaria.tasa_ultima": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VARIACION_DIARIA",
+			          "ConceptualProperty": "Tasa Ultima"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tasa ultima": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Ultima Tasa": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "variacion_diaria.variacion_ultimo_dia_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "VARIACION_DIARIA",
+			          "ConceptualProperty": "Variacion Ultimo Dia %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "variacion ultimo dia %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "variacion ultimo dia percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "variacion ultimo dia pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "Variacion Ultimo dia": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "resumen_moneda": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "resumen moneda": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "RESUMEN_MONEDAS": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "resumen_moneda.moneda_base": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS",
+			          "ConceptualProperty": "MONEDA_BASE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "moneda base": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "MONEDA_BASE": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "moneda headquarters": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "moneda center": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "moneda seat": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "moneda station": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "moneda pier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.451
+			          }
+			        }
+			      ]
+			    },
+			    "resumen_moneda.moneda": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS",
+			          "ConceptualProperty": "MONEDA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "moneda": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "resumen_moneda.dias_con_dato": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS",
+			          "ConceptualProperty": "DIAS_CON_DATO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dias con dato": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "DIAS_CON_DATO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "resumen_moneda.desde": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS",
+			          "ConceptualProperty": "DESDE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "desde": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "resumen_moneda.desde.jerarquía_de_fecha": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS",
+			          "VariationSource": "DESDE",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jerarquía de fecha": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "resumen_moneda.desde.año": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS",
+			          "VariationSource": "DESDE",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Año"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "año": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "desde año": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "resumen_moneda.desde.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS",
+			          "VariationSource": "DESDE",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "desde trimestre": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "resumen_moneda.desde.me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS",
+			          "VariationSource": "DESDE",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Mes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "me": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "desde me": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "resumen_moneda.desde.día": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS",
+			          "VariationSource": "DESDE",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Día"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "día": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "desde día": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "resumen_moneda.hasta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS",
+			          "ConceptualProperty": "HASTA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hasta": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "resumen_moneda.hasta.jerarquía_de_fecha": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS",
+			          "VariationSource": "HASTA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jerarquía de fecha": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "resumen_moneda.hasta.año": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS",
+			          "VariationSource": "HASTA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Año"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "año": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hasta año": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "resumen_moneda.hasta.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS",
+			          "VariationSource": "HASTA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hasta trimestre": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "resumen_moneda.hasta.me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS",
+			          "VariationSource": "HASTA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Mes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "me": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hasta me": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "resumen_moneda.hasta.día": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS",
+			          "VariationSource": "HASTA",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Día"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "día": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hasta día": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "resumen_moneda.tasa_minimum": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS",
+			          "ConceptualProperty": "TASA_MINIMA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tasa minimum": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TASA_MINIMA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "tasa iota": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "tasa modicum": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "tasa smidgeon": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "tasa smidgen": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "tasa least": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "tasa jot": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "tasa speck": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "resumen_moneda.tasa_maximum": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS",
+			          "ConceptualProperty": "TASA_MAXIMA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tasa maximum": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TASA_MAXIMA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "resumen_moneda.tasa_promedio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS",
+			          "ConceptualProperty": "TASA_PROMEDIO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tasa promedio": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TASA_PROMEDIO": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "resumen_moneda.tasa_ultima": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RESUMEN_MONEDAS",
+			          "ConceptualProperty": "TASA_ULTIMA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tasa ultima": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TASA_ULTIMA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "resumen_moneda_hasta_me_has_resumen_moneda_hasta_día": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda.hasta.me": {
+			          "Target": {
+			            "Entity": "resumen_moneda.hasta.me"
+			          }
+			        },
+			        "resumen_moneda.hasta.día": {
+			          "Target": {
+			            "Entity": "resumen_moneda.hasta.día"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.hasta.me"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.hasta.día"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "me_have_días"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.hasta.día"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.hasta.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "días_have_me"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "resumen_moneda.hasta.día"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "resumen_moneda.hasta.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "días_are_in_me2"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_hasta_trimestre_has_resumen_moneda_hasta_me": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda.hasta.trimestre": {
+			          "Target": {
+			            "Entity": "resumen_moneda.hasta.trimestre"
+			          }
+			        },
+			        "resumen_moneda.hasta.me": {
+			          "Target": {
+			            "Entity": "resumen_moneda.hasta.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.hasta.trimestre"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.hasta.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_me"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.hasta.me"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.hasta.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "me_have_trimestres"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "resumen_moneda.hasta.me"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "resumen_moneda.hasta.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "me_are_in_trimestres2"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_hasta_año_has_resumen_moneda_hasta_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda.hasta.año": {
+			          "Target": {
+			            "Entity": "resumen_moneda.hasta.año"
+			          }
+			        },
+			        "resumen_moneda.hasta.trimestre": {
+			          "Target": {
+			            "Entity": "resumen_moneda.hasta.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.hasta.año"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.hasta.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "años_have_trimestres"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.hasta.trimestre"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.hasta.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_años"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "resumen_moneda.hasta.trimestre"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "resumen_moneda.hasta.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_are_in_años2"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_hasta_jerarquía_de_fecha_has_resumen_moneda_hasta_día": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda.hasta.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "resumen_moneda.hasta.jerarquía_de_fecha"
+			          }
+			        },
+			        "resumen_moneda.hasta.día": {
+			          "Target": {
+			            "Entity": "resumen_moneda.hasta.día"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.hasta.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.hasta.día"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_días"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_hasta_jerarquía_de_fecha_has_resumen_moneda_hasta_me": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda.hasta.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "resumen_moneda.hasta.jerarquía_de_fecha"
+			          }
+			        },
+			        "resumen_moneda.hasta.me": {
+			          "Target": {
+			            "Entity": "resumen_moneda.hasta.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.hasta.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.hasta.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_me"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_hasta_jerarquía_de_fecha_has_resumen_moneda_hasta_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda.hasta.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "resumen_moneda.hasta.jerarquía_de_fecha"
+			          }
+			        },
+			        "resumen_moneda.hasta.trimestre": {
+			          "Target": {
+			            "Entity": "resumen_moneda.hasta.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.hasta.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.hasta.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_trimestres"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_hasta_jerarquía_de_fecha_has_resumen_moneda_hasta_año": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda.hasta.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "resumen_moneda.hasta.jerarquía_de_fecha"
+			          }
+			        },
+			        "resumen_moneda.hasta.año": {
+			          "Target": {
+			            "Entity": "resumen_moneda.hasta.año"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.hasta.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.hasta.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_años"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_hasta_has_jerarquía_de_fecha": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda.hasta": {
+			          "Target": {
+			            "Entity": "resumen_moneda.hasta"
+			          }
+			        },
+			        "resumen_moneda.hasta.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "resumen_moneda.hasta.jerarquía_de_fecha"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.hasta"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.hasta.jerarquía_de_fecha"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hastas_have_jerarquía_de_fechas"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_desde_me_has_resumen_moneda_desde_día": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda.desde.me": {
+			          "Target": {
+			            "Entity": "resumen_moneda.desde.me"
+			          }
+			        },
+			        "resumen_moneda.desde.día": {
+			          "Target": {
+			            "Entity": "resumen_moneda.desde.día"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.desde.me"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.desde.día"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "me_have_días1"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.desde.día"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.desde.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "días_have_me1"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "resumen_moneda.desde.día"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "resumen_moneda.desde.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "días_are_in_me1"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_desde_trimestre_has_resumen_moneda_desde_me": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda.desde.trimestre": {
+			          "Target": {
+			            "Entity": "resumen_moneda.desde.trimestre"
+			          }
+			        },
+			        "resumen_moneda.desde.me": {
+			          "Target": {
+			            "Entity": "resumen_moneda.desde.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.desde.trimestre"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.desde.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_me1"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.desde.me"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.desde.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "me_have_trimestres1"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "resumen_moneda.desde.me"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "resumen_moneda.desde.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "me_are_in_trimestres1"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_desde_año_has_resumen_moneda_desde_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda.desde.año": {
+			          "Target": {
+			            "Entity": "resumen_moneda.desde.año"
+			          }
+			        },
+			        "resumen_moneda.desde.trimestre": {
+			          "Target": {
+			            "Entity": "resumen_moneda.desde.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.desde.año"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.desde.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "años_have_trimestres1"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.desde.trimestre"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.desde.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_años1"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "resumen_moneda.desde.trimestre"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "resumen_moneda.desde.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_are_in_años1"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_desde_jerarquía_de_fecha_has_resumen_moneda_desde_día": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda.desde.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "resumen_moneda.desde.jerarquía_de_fecha"
+			          }
+			        },
+			        "resumen_moneda.desde.día": {
+			          "Target": {
+			            "Entity": "resumen_moneda.desde.día"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.desde.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.desde.día"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_días1"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_desde_jerarquía_de_fecha_has_resumen_moneda_desde_me": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda.desde.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "resumen_moneda.desde.jerarquía_de_fecha"
+			          }
+			        },
+			        "resumen_moneda.desde.me": {
+			          "Target": {
+			            "Entity": "resumen_moneda.desde.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.desde.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.desde.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_me1"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_desde_jerarquía_de_fecha_has_resumen_moneda_desde_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda.desde.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "resumen_moneda.desde.jerarquía_de_fecha"
+			          }
+			        },
+			        "resumen_moneda.desde.trimestre": {
+			          "Target": {
+			            "Entity": "resumen_moneda.desde.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.desde.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.desde.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_trimestres1"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_desde_jerarquía_de_fecha_has_resumen_moneda_desde_año": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda.desde.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "resumen_moneda.desde.jerarquía_de_fecha"
+			          }
+			        },
+			        "resumen_moneda.desde.año": {
+			          "Target": {
+			            "Entity": "resumen_moneda.desde.año"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.desde.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.desde.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_años1"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_desde_has_jerarquía_de_fecha": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda.desde": {
+			          "Target": {
+			            "Entity": "resumen_moneda.desde"
+			          }
+			        },
+			        "resumen_moneda.desde.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "resumen_moneda.desde.jerarquía_de_fecha"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda.desde"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.desde.jerarquía_de_fecha"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "desdes_have_jerarquía_de_fechas"
+			        }
+			      ]
+			    },
+			    "variacion_diaria_fecha_me_has_variacion_diaria_fecha_día": {
+			      "Binding": {
+			        "ConceptualEntity": "VARIACION_DIARIA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "variacion_diaria.fecha.me": {
+			          "Target": {
+			            "Entity": "variacion_diaria.fecha.me"
+			          }
+			        },
+			        "variacion_diaria.fecha.día": {
+			          "Target": {
+			            "Entity": "variacion_diaria.fecha.día"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "variacion_diaria.fecha.me"
+			            },
+			            "Object": {
+			              "Role": "variacion_diaria.fecha.día"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "me_have_días2"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "variacion_diaria.fecha.día"
+			            },
+			            "Object": {
+			              "Role": "variacion_diaria.fecha.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "días_have_me2"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "variacion_diaria.fecha.día"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "variacion_diaria.fecha.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "días_are_in_me"
+			        }
+			      ]
+			    },
+			    "variacion_diaria_fecha_trimestre_has_variacion_diaria_fecha_me": {
+			      "Binding": {
+			        "ConceptualEntity": "VARIACION_DIARIA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "variacion_diaria.fecha.trimestre": {
+			          "Target": {
+			            "Entity": "variacion_diaria.fecha.trimestre"
+			          }
+			        },
+			        "variacion_diaria.fecha.me": {
+			          "Target": {
+			            "Entity": "variacion_diaria.fecha.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "variacion_diaria.fecha.trimestre"
+			            },
+			            "Object": {
+			              "Role": "variacion_diaria.fecha.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_me2"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "variacion_diaria.fecha.me"
+			            },
+			            "Object": {
+			              "Role": "variacion_diaria.fecha.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "me_have_trimestres2"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "variacion_diaria.fecha.me"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "variacion_diaria.fecha.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "me_are_in_trimestres"
+			        }
+			      ]
+			    },
+			    "variacion_diaria_fecha_año_has_variacion_diaria_fecha_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "VARIACION_DIARIA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "variacion_diaria.fecha.año": {
+			          "Target": {
+			            "Entity": "variacion_diaria.fecha.año"
+			          }
+			        },
+			        "variacion_diaria.fecha.trimestre": {
+			          "Target": {
+			            "Entity": "variacion_diaria.fecha.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "variacion_diaria.fecha.año"
+			            },
+			            "Object": {
+			              "Role": "variacion_diaria.fecha.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "años_have_trimestres2"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "variacion_diaria.fecha.trimestre"
+			            },
+			            "Object": {
+			              "Role": "variacion_diaria.fecha.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_años2"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "variacion_diaria.fecha.trimestre"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "variacion_diaria.fecha.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_are_in_años"
+			        }
+			      ]
+			    },
+			    "variacion_diaria_fecha_jerarquía_de_fecha_has_variacion_diaria_fecha_día": {
+			      "Binding": {
+			        "ConceptualEntity": "VARIACION_DIARIA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "variacion_diaria.fecha.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "variacion_diaria.fecha.jerarquía_de_fecha"
+			          }
+			        },
+			        "variacion_diaria.fecha.día": {
+			          "Target": {
+			            "Entity": "variacion_diaria.fecha.día"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "variacion_diaria.fecha.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "variacion_diaria.fecha.día"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_días2"
+			        }
+			      ]
+			    },
+			    "variacion_diaria_fecha_jerarquía_de_fecha_has_variacion_diaria_fecha_me": {
+			      "Binding": {
+			        "ConceptualEntity": "VARIACION_DIARIA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "variacion_diaria.fecha.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "variacion_diaria.fecha.jerarquía_de_fecha"
+			          }
+			        },
+			        "variacion_diaria.fecha.me": {
+			          "Target": {
+			            "Entity": "variacion_diaria.fecha.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "variacion_diaria.fecha.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "variacion_diaria.fecha.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_me2"
+			        }
+			      ]
+			    },
+			    "variacion_diaria_fecha_jerarquía_de_fecha_has_variacion_diaria_fecha_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "VARIACION_DIARIA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "variacion_diaria.fecha.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "variacion_diaria.fecha.jerarquía_de_fecha"
+			          }
+			        },
+			        "variacion_diaria.fecha.trimestre": {
+			          "Target": {
+			            "Entity": "variacion_diaria.fecha.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "variacion_diaria.fecha.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "variacion_diaria.fecha.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_trimestres2"
+			        }
+			      ]
+			    },
+			    "variacion_diaria_fecha_jerarquía_de_fecha_has_variacion_diaria_fecha_año": {
+			      "Binding": {
+			        "ConceptualEntity": "VARIACION_DIARIA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "variacion_diaria.fecha.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "variacion_diaria.fecha.jerarquía_de_fecha"
+			          }
+			        },
+			        "variacion_diaria.fecha.año": {
+			          "Target": {
+			            "Entity": "variacion_diaria.fecha.año"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "variacion_diaria.fecha.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "variacion_diaria.fecha.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_años2"
+			        }
+			      ]
+			    },
+			    "variacion_diaria_fecha_has_jerarquía_de_fecha": {
+			      "Binding": {
+			        "ConceptualEntity": "VARIACION_DIARIA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "variacion_diaria.fecha": {
+			          "Target": {
+			            "Entity": "variacion_diaria.fecha"
+			          }
+			        },
+			        "variacion_diaria.fecha.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "variacion_diaria.fecha.jerarquía_de_fecha"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "variacion_diaria.fecha"
+			            },
+			            "Object": {
+			              "Role": "variacion_diaria.fecha.jerarquía_de_fecha"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fechas_have_jerarquía_de_fechas"
+			        }
+			      ]
+			    },
+			    "variacion_diaria_has_resumen_moneda": {
+			      "Binding": {
+			        "ConceptualEntity": "VARIACION_DIARIA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "variacion_diaria": {
+			          "Target": {
+			            "Entity": "variacion_diaria"
+			          }
+			        },
+			        "resumen_moneda": {
+			          "Target": {
+			            "Entity": "resumen_moneda"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "variacion_diaria"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "variacion_diarias_have_resumen_monedas"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda"
+			            },
+			            "Object": {
+			              "Role": "variacion_diaria"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "resumen_monedas_have_variacion_diarias"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_has_tasa_ultima": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda": {
+			          "Target": {
+			            "Entity": "resumen_moneda"
+			          }
+			        },
+			        "resumen_moneda.tasa_ultima": {
+			          "Target": {
+			            "Entity": "resumen_moneda.tasa_ultima"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.tasa_ultima"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "resumen_monedas_have_tasa_ultimas"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_has_tasa_promedio": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda": {
+			          "Target": {
+			            "Entity": "resumen_moneda"
+			          }
+			        },
+			        "resumen_moneda.tasa_promedio": {
+			          "Target": {
+			            "Entity": "resumen_moneda.tasa_promedio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.tasa_promedio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "resumen_monedas_have_tasa_promedios"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_has_tasa_maximum": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda": {
+			          "Target": {
+			            "Entity": "resumen_moneda"
+			          }
+			        },
+			        "resumen_moneda.tasa_maximum": {
+			          "Target": {
+			            "Entity": "resumen_moneda.tasa_maximum"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.tasa_maximum"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "resumen_monedas_have_tasa_maxima"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_has_tasa_minimum": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda": {
+			          "Target": {
+			            "Entity": "resumen_moneda"
+			          }
+			        },
+			        "resumen_moneda.tasa_minimum": {
+			          "Target": {
+			            "Entity": "resumen_moneda.tasa_minimum"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.tasa_minimum"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "resumen_monedas_have_tasa_minima"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_has_hasta": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda": {
+			          "Target": {
+			            "Entity": "resumen_moneda"
+			          }
+			        },
+			        "resumen_moneda.hasta": {
+			          "Target": {
+			            "Entity": "resumen_moneda.hasta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.hasta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "resumen_monedas_have_hastas"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_has_desde": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda": {
+			          "Target": {
+			            "Entity": "resumen_moneda"
+			          }
+			        },
+			        "resumen_moneda.desde": {
+			          "Target": {
+			            "Entity": "resumen_moneda.desde"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.desde"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "resumen_monedas_have_desdes"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_has_dias_con_dato": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda": {
+			          "Target": {
+			            "Entity": "resumen_moneda"
+			          }
+			        },
+			        "resumen_moneda.dias_con_dato": {
+			          "Target": {
+			            "Entity": "resumen_moneda.dias_con_dato"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.dias_con_dato"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "resumen_monedas_have_dias_con_datos"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_has_moneda": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda": {
+			          "Target": {
+			            "Entity": "resumen_moneda"
+			          }
+			        },
+			        "resumen_moneda.moneda": {
+			          "Target": {
+			            "Entity": "resumen_moneda.moneda"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.moneda"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "resumen_monedas_have_monedas"
+			        }
+			      ]
+			    },
+			    "resumen_moneda_has_moneda_base": {
+			      "Binding": {
+			        "ConceptualEntity": "RESUMEN_MONEDAS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "resumen_moneda": {
+			          "Target": {
+			            "Entity": "resumen_moneda"
+			          }
+			        },
+			        "resumen_moneda.moneda_base": {
+			          "Target": {
+			            "Entity": "resumen_moneda.moneda_base"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "resumen_moneda"
+			            },
+			            "Object": {
+			              "Role": "resumen_moneda.moneda_base"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "resumen_monedas_have_moneda_bases"
+			        }
+			      ]
+			    },
+			    "variacion_diaria_has_variacion_ultimo_dia_": {
+			      "Binding": {
+			        "ConceptualEntity": "VARIACION_DIARIA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "variacion_diaria": {
+			          "Target": {
+			            "Entity": "variacion_diaria"
+			          }
+			        },
+			        "variacion_diaria.variacion_ultimo_dia_": {
+			          "Target": {
+			            "Entity": "variacion_diaria.variacion_ultimo_dia_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "variacion_diaria"
+			            },
+			            "Object": {
+			              "Role": "variacion_diaria.variacion_ultimo_dia_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "variacion_diarias_have_variacion_ultimo_dia_"
+			        }
+			      ]
+			    },
+			    "variacion_diaria_has_tasa_ultima": {
+			      "Binding": {
+			        "ConceptualEntity": "VARIACION_DIARIA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "variacion_diaria": {
+			          "Target": {
+			            "Entity": "variacion_diaria"
+			          }
+			        },
+			        "variacion_diaria.tasa_ultima": {
+			          "Target": {
+			            "Entity": "variacion_diaria.tasa_ultima"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "variacion_diaria"
+			            },
+			            "Object": {
+			              "Role": "variacion_diaria.tasa_ultima"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "variacion_diarias_have_tasa_ultima"
+			        }
+			      ]
+			    },
+			    "variacion_diaria_has_variacion_pct": {
+			      "Binding": {
+			        "ConceptualEntity": "VARIACION_DIARIA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "variacion_diaria": {
+			          "Target": {
+			            "Entity": "variacion_diaria"
+			          }
+			        },
+			        "variacion_diaria.variacion_pct": {
+			          "Target": {
+			            "Entity": "variacion_diaria.variacion_pct"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "variacion_diaria"
+			            },
+			            "Object": {
+			              "Role": "variacion_diaria.variacion_pct"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "variacion_diarias_have_variacion_pcts"
+			        }
+			      ]
+			    },
+			    "variacion_diaria_has_tasa_anterior": {
+			      "Binding": {
+			        "ConceptualEntity": "VARIACION_DIARIA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "variacion_diaria": {
+			          "Target": {
+			            "Entity": "variacion_diaria"
+			          }
+			        },
+			        "variacion_diaria.tasa_anterior": {
+			          "Target": {
+			            "Entity": "variacion_diaria.tasa_anterior"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "variacion_diaria"
+			            },
+			            "Object": {
+			              "Role": "variacion_diaria.tasa_anterior"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "variacion_diarias_have_tasa_anterior"
+			        }
+			      ]
+			    },
+			    "variacion_diaria_has_tasa": {
+			      "Binding": {
+			        "ConceptualEntity": "VARIACION_DIARIA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "variacion_diaria": {
+			          "Target": {
+			            "Entity": "variacion_diaria"
+			          }
+			        },
+			        "variacion_diaria.tasa": {
+			          "Target": {
+			            "Entity": "variacion_diaria.tasa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "variacion_diaria"
+			            },
+			            "Object": {
+			              "Role": "variacion_diaria.tasa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "variacion_diarias_have_tasas"
+			        }
+			      ]
+			    },
+			    "variacion_diaria_has_moneda_base": {
+			      "Binding": {
+			        "ConceptualEntity": "VARIACION_DIARIA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "variacion_diaria": {
+			          "Target": {
+			            "Entity": "variacion_diaria"
+			          }
+			        },
+			        "variacion_diaria.moneda_base": {
+			          "Target": {
+			            "Entity": "variacion_diaria.moneda_base"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "variacion_diaria"
+			            },
+			            "Object": {
+			              "Role": "variacion_diaria.moneda_base"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "variacion_diarias_have_moneda_bases"
+			        }
+			      ]
+			    },
+			    "variacion_diaria_has_fecha": {
+			      "Binding": {
+			        "ConceptualEntity": "VARIACION_DIARIA"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "variacion_diaria": {
+			          "Target": {
+			            "Entity": "variacion_diaria"
+			          }
+			        },
+			        "variacion_diaria.fecha": {
+			          "Target": {
+			            "Entity": "variacion_diaria.fecha"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "variacion_diaria"
+			            },
+			            "Object": {
+			              "Role": "variacion_diaria.fecha"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "variacion_diarias_have_fechas"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+
