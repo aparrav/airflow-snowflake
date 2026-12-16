@@ -1,0 +1,114 @@
+table RESUMEN_MONEDAS
+	lineageTag: 4e0ae47b-5d03-494b-bcf4-f62d839b74dc
+
+	column MONEDA_BASE
+		dataType: string
+		lineageTag: c70c0784-741f-401f-bba9-b3a873d3295a
+		summarizeBy: none
+		sourceColumn: MONEDA_BASE
+
+		annotation SummarizationSetBy = Automatic
+
+	column MONEDA
+		dataType: string
+		lineageTag: 71d98d9f-4ddf-4702-938c-6de996f7b73f
+		summarizeBy: none
+		sourceColumn: MONEDA
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIAS_CON_DATO
+		dataType: double
+		lineageTag: 24c65b2c-0d0f-40b0-968c-00882c122eae
+		summarizeBy: sum
+		sourceColumn: DIAS_CON_DATO
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DESDE
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: bf07747c-6660-4243-ab43-b89b4482228d
+		summarizeBy: none
+		sourceColumn: DESDE
+
+		variation Variation
+			isDefault
+			relationship: 291b6989-8d52-4b86-9557-1524433a71e1
+			defaultHierarchy: LocalDateTable_80309ade-b36b-403f-9306-8ba30c40e2f7.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column HASTA
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 981ad057-cffa-4d54-ac91-fc833b77c058
+		summarizeBy: none
+		sourceColumn: HASTA
+
+		variation Variation
+			isDefault
+			relationship: 330ae706-4265-4d4b-a7dc-94895bd4d3fd
+			defaultHierarchy: LocalDateTable_34991262-336b-4c19-8cb5-8d17b7fe2622.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column TASA_MINIMA
+		dataType: double
+		lineageTag: 2b6f7df6-97c9-4dd4-9687-979a5f47e9b0
+		summarizeBy: sum
+		sourceColumn: TASA_MINIMA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TASA_MAXIMA
+		dataType: double
+		lineageTag: 93039d32-87e0-4fea-8566-8a2ad61a3e15
+		summarizeBy: sum
+		sourceColumn: TASA_MAXIMA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TASA_PROMEDIO
+		dataType: double
+		lineageTag: 34acd0b8-a03a-413a-9963-4cbf989212de
+		summarizeBy: sum
+		sourceColumn: TASA_PROMEDIO
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TASA_ULTIMA
+		dataType: double
+		lineageTag: 6912ca05-c8ba-4c7c-a9ea-21b9f5cca247
+		summarizeBy: sum
+		sourceColumn: TASA_ULTIMA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition RESUMEN_MONEDAS = m
+		mode: import
+		source =
+				let
+				    Origen = Snowflake.Databases("aegqcqi-kb35541.snowflakecomputing.com","WH_AIRFLOW",[Implementation="2.0", Role="ROL_POWERBI"]),
+				    TIPOS_CAMBIO_Database = Origen{[Name="TIPOS_CAMBIO",Kind="Database"]}[Data],
+				    GOLD_Schema = TIPOS_CAMBIO_Database{[Name="GOLD",Kind="Schema"]}[Data],
+				    RESUMEN_MONEDAS_Table = GOLD_Schema{[Name="RESUMEN_MONEDAS",Kind="Table"]}[Data]
+				in
+				    RESUMEN_MONEDAS_Table
+
+	annotation PBI_ResultType = Table
+

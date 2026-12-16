@@ -1,0 +1,24 @@
+model Model
+	culture: es-MX
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-CL
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["VARIACION_DIARIA","RESUMEN_MONEDAS"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table VARIACION_DIARIA
+ref table DateTableTemplate_cf0777ba-711f-417a-9571-2c13b8fd98fc
+ref table LocalDateTable_49b32249-b690-488d-bfe1-615e473b07b6
+ref table RESUMEN_MONEDAS
+ref table LocalDateTable_80309ade-b36b-403f-9306-8ba30c40e2f7
+ref table LocalDateTable_34991262-336b-4c19-8cb5-8d17b7fe2622
+
+ref cultureInfo es-MX
+

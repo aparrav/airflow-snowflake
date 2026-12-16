@@ -1,0 +1,26 @@
+relationship 8853a6ce-0410-400a-b947-2d938a6a030e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: VARIACION_DIARIA.FECHA
+	toColumn: LocalDateTable_49b32249-b690-488d-bfe1-615e473b07b6.Date
+
+relationship 291b6989-8d52-4b86-9557-1524433a71e1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RESUMEN_MONEDAS.DESDE
+	toColumn: LocalDateTable_80309ade-b36b-403f-9306-8ba30c40e2f7.Date
+
+relationship 330ae706-4265-4d4b-a7dc-94895bd4d3fd
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RESUMEN_MONEDAS.HASTA
+	toColumn: LocalDateTable_34991262-336b-4c19-8cb5-8d17b7fe2622.Date
+
+relationship AutoDetected_77b61284-5d09-40e4-a480-db9fb2c9fee7
+	fromColumn: VARIACION_DIARIA.MONEDA
+	toColumn: RESUMEN_MONEDAS.MONEDA
+
+relationship ce232fec-bca4-49a7-efb5-8e3d33995bfe
+	isActive: false
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: VARIACION_DIARIA.MONEDA
+	toColumn: RESUMEN_MONEDAS.DIAS_CON_DATO
+

@@ -1,0 +1,391 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "33ff4f0d638bbc1d325f",
+  "position": {
+    "x": 0,
+    "y": 728.18897637795283,
+    "z": 8000,
+    "height": 352.755905511811,
+    "width": 1920,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RESUMEN_MONEDAS"
+                    }
+                  },
+                  "Property": "MONEDA"
+                }
+              },
+              "queryRef": "RESUMEN_MONEDAS.MONEDA",
+              "nativeQueryRef": "MONEDA"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RESUMEN_MONEDAS"
+                    }
+                  },
+                  "Property": "DIAS_CON_DATO"
+                }
+              },
+              "queryRef": "Sum(RESUMEN_MONEDAS.DIAS_CON_DATO)",
+              "nativeQueryRef": "DIAS_CON_DATO"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RESUMEN_MONEDAS"
+                    }
+                  },
+                  "Property": "TASA_MINIMA"
+                }
+              },
+              "queryRef": "Sum(RESUMEN_MONEDAS.TASA_MINIMA)",
+              "nativeQueryRef": "TASA_MINIMA"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RESUMEN_MONEDAS"
+                    }
+                  },
+                  "Property": "TASA_MAXIMA"
+                }
+              },
+              "queryRef": "Sum(RESUMEN_MONEDAS.TASA_MAXIMA)",
+              "nativeQueryRef": "TASA_MAXIMA"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RESUMEN_MONEDAS"
+                    }
+                  },
+                  "Property": "TASA_PROMEDIO"
+                }
+              },
+              "queryRef": "Sum(RESUMEN_MONEDAS.TASA_PROMEDIO)",
+              "nativeQueryRef": "TASA_PROMEDIO"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RESUMEN_MONEDAS"
+                    }
+                  },
+                  "Property": "TASA_ULTIMA"
+                }
+              },
+              "queryRef": "Sum(RESUMEN_MONEDAS.TASA_ULTIMA)",
+              "nativeQueryRef": "TASA_ULTIMA"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "RESUMEN_MONEDAS"
+                  }
+                },
+                "Property": "MONEDA"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            },
+            "defaultColumnWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "90D"
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnFormatting": [
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "RESUMEN_MONEDAS.MONEDA"
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "20D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {
+            "gridHorizontal": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "gridHorizontalColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "gridHorizontalWeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "7D"
+                }
+              }
+            },
+            "gridVertical": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "gridVerticalColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "gridVerticalWeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "outlineWeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            },
+            "outlineStyle": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "imageWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "81D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "stylePreset": [
+        {
+          "properties": {
+            "name": {
+              "expr": {
+                "Literal": {
+                  "Value": "'AlternatingRowsNew'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "3fd8f55eefa9f21c7efb",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RESUMEN_MONEDAS"
+              }
+            },
+            "Property": "MONEDA"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "4922f3ff7782cbd79402",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RESUMEN_MONEDAS"
+              }
+            },
+            "Property": "DIAS_CON_DATO"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "d879fb6d5433f0b9ff93",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RESUMEN_MONEDAS"
+              }
+            },
+            "Property": "TASA_MINIMA"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "9792ed0a6a52f8182a0b",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RESUMEN_MONEDAS"
+              }
+            },
+            "Property": "TASA_MAXIMA"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "b33d97d869b0513ac596",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RESUMEN_MONEDAS"
+              }
+            },
+            "Property": "TASA_PROMEDIO"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "d2f594a71e9dc7d89292",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RESUMEN_MONEDAS"
+              }
+            },
+            "Property": "TASA_ULTIMA"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
