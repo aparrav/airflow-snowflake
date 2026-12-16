@@ -1,0 +1,117 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "5c51b668723bda52a85e",
+  "position": {
+    "x": 0,
+    "y": 357.79527559055123,
+    "z": 6000,
+    "height": 370.3937007874016,
+    "width": 960,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "VARIACION_DIARIA"
+                    }
+                  },
+                  "Property": "FECHA"
+                }
+              },
+              "queryRef": "VARIACION_DIARIA.FECHA",
+              "nativeQueryRef": "FECHA",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "VARIACION_DIARIA"
+                        }
+                      },
+                      "Property": "TASA"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Sum(VARIACION_DIARIA.TASA)",
+              "nativeQueryRef": "Promedio de TASA"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "VARIACION_DIARIA"
+                  }
+                },
+                "Property": "FECHA"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "443258b42c44d6a918b2",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "VARIACION_DIARIA"
+                  }
+                },
+                "Property": "TASA"
+              }
+            },
+            "Function": 1
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "86c422b0a2e1fb13da12",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "VARIACION_DIARIA"
+              }
+            },
+            "Property": "FECHA"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}
